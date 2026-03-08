@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Mood Journal",
+  "description": "An AI-powered mood journal that provides deep emotional insights, pattern detection, and personalized wellness nudges using Gemini AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
